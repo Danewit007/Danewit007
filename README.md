@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Daniel Ibitoye 👋
 
-<!--
-**Danewit007/Danewit007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer based in Abeokuta, Nigeria.**
 
-Here are some ideas to get you started:
+I build clean, responsive websites for businesses using HTML, CSS, JavaScript, and React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- HTML5 & CSS3
+- JavaScript
+- React
+- Responsive Web Design
+
+## 🚀 Featured Projects
+
+- [farmally-website](https://github.com/Danewit007/farmally-website) — A farm/agriculture website project.
+- [refractor](https://github.com/Danewit007/refractor) — A web project built with JavaScript.
+
+## 📫 Connect With Me
+
+- 🌐 Portfolio: [WebMint Studio](https://webmintstudiowebsitev2.vercel.app/)
+- ✉️ Email: [danewitdaniel3@gmail.com](mailto:danewitdaniel3@gmail.com)
+- 📍 Location: Abeokuta, Nigeria
+
+> Open to freelance projects, collaborations, and web development opportunities.
