@@ -13,8 +13,12 @@ I build clean, responsive websites for businesses using HTML, CSS, JavaScript, a
 
 ## 🚀 Featured Projects
 
-- [farmally-website](https://github.com/Danewit007/farmally-website) — A farm/agriculture website project.
-- [refractor](https://github.com/Danewit007/refractor) — A web project built with JavaScript.
+- [WebMint Studio Portfolio](https://github.com/Danewit007/webmint-studio-portfolio) — [Live site](https://webmintstudiowebsitev2.vercel.app/)
+- [Markex — Nigeria's Trusted Marketplace](https://github.com/Danewit007/markex-hub-website) — [markexhub.com](https://markexhub.com)
+- [BatiKash — Pay Bills · Invest · Shop](https://github.com/Danewit007/batikash-website) — [batikash.org](https://batikash.org)
+- [The Mariyam's Ways Foundation](https://github.com/Danewit007/mariyamsways-foundation-website) — [mariyamswaysfoundation.org](https://mariyamswaysfoundation.org)
+- [YOTIM — Yinka Oladimeji Teaching and Impact Ministry](https://github.com/Danewit007/yotim-website) — [yinkaoladimeji.org](https://yinkaoladimeji.org)
+- [Emiola Osifeso Portfolio](https://github.com/Danewit007/emiola-osifeso-website) — [emiolaosifeso.com](https://emiolaosifeso.com)
 
 ## 📫 Connect With Me
 
